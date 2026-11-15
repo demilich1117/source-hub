@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 89,
+  "revision": 99,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1271,6 +1271,117 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-11-08T03:44:12.295Z"
+    },
+    {
+      "id": "5ed7230bef9de76197e537583a0a212c7a49fd2da7e920067f5f5a41dea623cb",
+      "path": "assets/tide-and-hearth/1.0.0/departure-9568140d1b45eec6.png",
+      "name": "出航前夜",
+      "collection": "tide-and-hearth",
+      "version": "1.0.0",
+      "hash": "9568140d1b45eec61d82599771657dd3141581aaa06836f24a1fcdecc564b2bd",
+      "bytes": 3155522,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "潮与炉火",
+        "绘本",
+        "开场"
+      ],
+      "note": "ImageGen生成；潮与炉火角色卡场景插画。",
+      "archived": false,
+      "addedAt": "2026-11-15T05:59:09.319Z"
+    },
+    {
+      "id": "3ff511ecc37f0007365bc7683da9531460692d4e74e75642cd386fa2c318c383",
+      "path": "assets/tide-and-hearth/1.0.0/rain-fafead7f8a308cad.png",
+      "name": "雨日留守",
+      "collection": "tide-and-hearth",
+      "version": "1.0.0",
+      "hash": "fafead7f8a308cad38368688666c8052f997667596642670a13b2ee8265ec214",
+      "bytes": 3556153,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "潮与炉火",
+        "绘本",
+        "开场"
+      ],
+      "note": "ImageGen生成；潮与炉火角色卡场景插画。",
+      "archived": false,
+      "addedAt": "2026-11-15T05:59:10.635Z"
+    },
+    {
+      "id": "df104edc6964063d6aeea4c52becf5d4e6df380c52afe371e5d1fc2c9a0c9085",
+      "path": "assets/tide-and-hearth/1.0.0/return-25040ba6fec6e2e0.png",
+      "name": "归航重逢",
+      "collection": "tide-and-hearth",
+      "version": "1.0.0",
+      "hash": "25040ba6fec6e2e04f9263a512695be9ea9606adac4d218df9a2c609fd8c6acb",
+      "bytes": 3775869,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "潮与炉火",
+        "绘本",
+        "开场"
+      ],
+      "note": "ImageGen生成；潮与炉火角色卡场景插画。",
+      "archived": false,
+      "addedAt": "2026-11-15T05:59:11.793Z"
+    },
+    {
+      "id": "f2a81449da8d6800ac6c177af462bfd982fd4bf906341849ce6d10ceb03cd3d0",
+      "path": "assets/tide-and-hearth/1.0.0/winter-05eaa240944800bb.png",
+      "name": "仲冬围炉",
+      "collection": "tide-and-hearth",
+      "version": "1.0.0",
+      "hash": "05eaa240944800bb5c1116f07036e5f122f66391261ed7d65aab946e1d48fb17",
+      "bytes": 3345300,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "潮与炉火",
+        "绘本",
+        "开场"
+      ],
+      "note": "ImageGen生成；潮与炉火角色卡场景插画。",
+      "archived": false,
+      "addedAt": "2026-11-15T05:59:12.899Z"
+    },
+    {
+      "id": "f2ce153d7c2c5c0b654d6c642a4af44c98a5f754cdc709537e53c75bb224c5c0",
+      "path": "assets/tide-and-hearth/1.0.0/objects-b4999a2e8afbb104.png",
+      "name": "鸥湾生活物件",
+      "collection": "tide-and-hearth",
+      "version": "1.0.0",
+      "hash": "b4999a2e8afbb1049f5796dd599cde0d6f5fbe3dd59820f4cb20796750195e73",
+      "bytes": 2888398,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "潮与炉火",
+        "透明装饰",
+        "物件",
+        "图集"
+      ],
+      "note": "ImageGen生成；3列2行透明图集：钥匙、行囊与琥珀、盾、蓝织物铜扣、绿织物绳结、木杯。每格512像素。",
+      "archived": false,
+      "addedAt": "2026-11-15T06:05:43.932Z"
     }
   ]
 }
