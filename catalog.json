@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 99,
+  "revision": 103,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1382,6 +1382,52 @@
       "note": "ImageGen生成；3列2行透明图集：钥匙、行囊与琥珀、盾、蓝织物铜扣、绿织物绳结、木杯。每格512像素。",
       "archived": false,
       "addedAt": "2026-11-15T06:05:43.932Z"
+    },
+    {
+      "id": "d27342f30e61cc55ea8e4bb3b71b487e426771da899678e877f4d077a6bd0d57",
+      "path": "assets/norse-to-meet-you/1.0.0/harbor-b623e6ca1641416d.png",
+      "name": "榛湾春日港口",
+      "collection": "norse-to-meet-you",
+      "version": "1.0.0",
+      "hash": "b623e6ca1641416d7df836742144adcc495d305462995f438f946460cd2a61af",
+      "bytes": 3495215,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 2172,
+      "height": 724,
+      "animated": false,
+      "tags": [
+        "维京",
+        "港口",
+        "横幅",
+        "水彩"
+      ],
+      "note": "Norse to Meet You 1.0.0 创建页横幅。内置 ImageGen 生成；864年虚构丹麦榛湾。保留原始PNG。",
+      "archived": false,
+      "addedAt": "2026-11-15T13:50:50.586Z"
+    },
+    {
+      "id": "2f8f30a778bde9e5bdf2a133a0962d667f061717706bc8059ff6726b6222fdae",
+      "path": "assets/norse-to-meet-you/1.0.0/longboat-faf83d1fca71f5c0.png",
+      "name": "长船与海风",
+      "collection": "norse-to-meet-you",
+      "version": "1.0.0",
+      "hash": "faf83d1fca71f5c0a890d8130c428c318ba0ef0966cf5e3bc3b330dc4198980e",
+      "bytes": 2725949,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "维京",
+        "长船",
+        "透明背景",
+        "装饰"
+      ],
+      "note": "Norse to Meet You 1.0.0 手记页边与状态栏装饰。内置 ImageGen 生成，RGBA原始PNG，透明背景。",
+      "archived": false,
+      "addedAt": "2026-11-15T13:50:51.976Z"
     }
   ]
 }
