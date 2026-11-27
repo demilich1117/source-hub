@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 103,
+  "revision": 106,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1428,6 +1428,60 @@
       "note": "Norse to Meet You 1.0.0 手记页边与状态栏装饰。内置 ImageGen 生成，RGBA原始PNG，透明背景。",
       "archived": false,
       "addedAt": "2026-11-15T13:50:51.976Z"
+    },
+    {
+      "id": "5ff0cab80ef80e5cce5895bb69642c72165615cbff9b770b316e46ee3532c40c",
+      "path": "assets/vice-coast/1.0.0/ocean-drive-437c28d984e55943.webp",
+      "name": "ocean-drive.webp",
+      "collection": "vice-coast",
+      "version": "1.0.0",
+      "hash": "437c28d984e55943a2b426bc1a0c939bdde5d7445f5ab3192e204ee2477b9963",
+      "bytes": 427998,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1920,
+      "height": 1200,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-11-27T07:50:07.170Z"
+    },
+    {
+      "id": "a27cc7f484b154ba9bfb27bc6a569367cb3e4056bab4c174e3d7336a87b3d114",
+      "path": "assets/vice-coast/1.0.0/postcard-5ed527f291ccadc9.webp",
+      "name": "postcard.webp",
+      "collection": "vice-coast",
+      "version": "1.0.0",
+      "hash": "5ed527f291ccadc92567ec2f233efd8a9724c52318499306f15b05e95e9a53a3",
+      "bytes": 65098,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1380,
+      "height": 234,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-11-27T07:50:07.602Z"
+    },
+    {
+      "id": "0cfe37cefb329a903355bc2a24b4eabff59153cd93a5fa9cb878c3f55e52c9a4",
+      "path": "assets/vice-coast/1.0.0/lettering-ae195b97edb61549.webp",
+      "name": "lettering.webp",
+      "collection": "vice-coast",
+      "version": "1.0.0",
+      "hash": "ae195b97edb615499bb770b0a3624ccae61906fc7936a1b4b789ff5448a1e179",
+      "bytes": 30364,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 870,
+      "height": 315,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-11-27T07:50:08.015Z"
     }
   ]
 }
