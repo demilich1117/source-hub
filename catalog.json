@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 106,
+  "revision": 107,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1482,6 +1482,24 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-11-27T07:50:08.015Z"
+    },
+    {
+      "id": "447b4fcd40ecec28cc7277e33fc7c8a1285b259707ddc21d516f0eed32b6685b",
+      "path": "assets/vice-coast/2.0.0/prism-night-62f0a03a13a4881c.webp",
+      "name": "prism-night.webp",
+      "collection": "vice-coast",
+      "version": "2.0.0",
+      "hash": "62f0a03a13a4881cdcd0f480d220cb3bf1da4d3df360cedcdce4d27d5cf34aa1",
+      "bytes": 411508,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-11-29T02:08:57.289Z"
     }
   ]
 }
