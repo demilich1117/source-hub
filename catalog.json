@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 107,
+  "revision": 119,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1500,6 +1500,138 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-11-29T02:08:57.289Z"
+    },
+    {
+      "id": "21c9d3371377032ce360404781d0315bad54181ff310196a4f65d75325e1ed38",
+      "path": "assets/port-sunset/1.0.0/ventrue-vera-b3dec12fec255e09.png",
+      "name": "梵卓 · 薇拉·沃斯",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "b3dec12fec255e0978d7954c93c5690fb75a1d92e3cf3b4871b5b2269587e1e7",
+      "bytes": 649273,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "梵卓"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:13.251Z"
+    },
+    {
+      "id": "3c9d7f11c8ab0205296e421bb04af5a133796fb815369e82bacda820c1f3ea11",
+      "path": "assets/port-sunset/1.0.0/brujah-rosa-cf0c7b9449226153.png",
+      "name": "布鲁赫 · 罗莎·索托",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "cf0c7b9449226153922ea886a4414f9d92daf86d0e877da618567686456c9d3e",
+      "bytes": 674756,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "布鲁赫"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:13.744Z"
+    },
+    {
+      "id": "6c56788eec16fdd23de26064a30399f5f8d5904f26dc745e02cb577795b2f2e3",
+      "path": "assets/port-sunset/1.0.0/toreador-luca-3731f935c4ec7c84.png",
+      "name": "托瑞多 · 卢卡·塞拉",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "3731f935c4ec7c8429c671fdaabd393041955a0820e140bce8baff6710d85dc4",
+      "bytes": 598935,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "托瑞多"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:14.126Z"
+    },
+    {
+      "id": "1c294c4f10d3aba2c6e156f4427e3316b4e50c9b4fcb0b40505bf1917e9a7d8e",
+      "path": "assets/port-sunset/1.0.0/nosferatu-ellis-f7268544d433ae85.png",
+      "name": "诺斯费拉图 · 埃利斯·芬奇",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "f7268544d433ae85e8c4bd2ec3b38a2dff8efb1cfbefb3bde88a6ab8e98d6e6e",
+      "bytes": 728232,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "诺斯费拉图"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:14.496Z"
+    },
+    {
+      "id": "f47e88f18924a400ce456238e65294c0d1b4f2df11bffd33851fe3ec52fa8078",
+      "path": "assets/port-sunset/1.0.0/gangrel-kieran-49d1f992f083264e.png",
+      "name": "冈格罗 · 基兰·肖",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "49d1f992f083264e02b28ed5aceb86bf74646334a8ed72e9032890f545d990e1",
+      "bytes": 665876,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "冈格罗"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:14.873Z"
+    },
+    {
+      "id": "0a78e5aa7c9111b545d311da0b05c78473edc08fa81c750a85855621b50054e1",
+      "path": "assets/port-sunset/1.0.0/tremere-qiwen-cb2056b98f41b2b9.png",
+      "name": "睿魔尔 · 沈绮文",
+      "collection": "port-sunset",
+      "version": "1.0.0",
+      "hash": "cb2056b98f41b2b9dd9639e8f7a023b7521aaee8e0da9c899dffd7b5da270218",
+      "bytes": 677008,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "tags": [
+        "Port Sunset",
+        "预设头像",
+        "睿魔尔"
+      ],
+      "note": "第九代来客预设头像，取自首版六人原画。",
+      "archived": false,
+      "addedAt": "2026-12-06T07:32:15.243Z"
     }
   ]
 }
