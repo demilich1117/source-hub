@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 119,
+  "revision": 133,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1632,6 +1632,160 @@
       "note": "第九代来客预设头像，取自首版六人原画。",
       "archived": false,
       "addedAt": "2026-12-06T07:32:15.243Z"
+    },
+    {
+      "id": "e310f15584457e48c63aea089c32e47356db23166846d39f633c232cad270c45",
+      "path": "assets/port-sunset/1.1.0/ventrue-vera-selfie-74e03b62e1cd1768.jpg",
+      "name": "薇拉·沃斯 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "74e03b62e1cd1768e59ecb7b287795353d1c6b74adb384cc489ff8992ef66e64",
+      "bytes": 353399,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.723Z"
+    },
+    {
+      "id": "3a67f5a21a985399b60edd717fbf86eb3a6a66e7190a435ef04be0edcc8b7abd",
+      "path": "assets/port-sunset/1.1.0/brujah-rosa-selfie-7abf0bca41b0efc7.jpg",
+      "name": "罗莎·索托 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "7abf0bca41b0efc79c1ee71889341bf106f83f65e058e1e0501ee798b807401f",
+      "bytes": 377269,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.760Z"
+    },
+    {
+      "id": "645067b6ceb36760469ddd7c0f5a19f0878b269d9f09c721ed7d8eafdcef11e5",
+      "path": "assets/port-sunset/1.1.0/toreador-luca-selfie-ee541ece4087e566.jpg",
+      "name": "卢卡·塞拉 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "ee541ece4087e566477aa1fbf0b8b80838b86d00fc03853c2878110b4b7248a7",
+      "bytes": 277293,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.778Z"
+    },
+    {
+      "id": "2aa412a4003b4f25ef395a3eed48f088c802e44759ad39bd94e679420d829a87",
+      "path": "assets/port-sunset/1.1.0/nosferatu-ellis-selfie-d0ccb8d7f02552f2.jpg",
+      "name": "埃利斯·芬奇 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "d0ccb8d7f02552f2f9297dcc79e6c540fb2ab1f8c16a99bccb25e47a1e124742",
+      "bytes": 387373,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.802Z"
+    },
+    {
+      "id": "7071180ab026d8aee90c7601e52ba994953a0facef69095cac5847f803edf806",
+      "path": "assets/port-sunset/1.1.0/gangrel-kieran-selfie-b569383c484f62ae.jpg",
+      "name": "基兰·肖 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "b569383c484f62aec2850a333da2867aff00179aa577882deef8c6c4299c4ad1",
+      "bytes": 373444,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.824Z"
+    },
+    {
+      "id": "6a12147d93d4258e5cc51c7ab3deaf4973f0b3d6323b0455e0262bc226f2ad1e",
+      "path": "assets/port-sunset/1.1.0/tremere-qiwen-selfie-2b6fd2a5f1023b48.jpg",
+      "name": "沈绮文 · 夜生活自拍",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "2b6fd2a5f1023b484f4b1638f8e16351b7ddaa804ef4880f3e067d208d1b3209",
+      "bytes": 321344,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "头像",
+        "自拍",
+        "日落港"
+      ],
+      "note": "Port Sunset 预设来客。根据原角色插画生成的自拍风肖像。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.841Z"
+    },
+    {
+      "id": "81eebd386a1210b4c5feee9f1cd66d8d5597633770766f9737bbc5b6e3134853",
+      "path": "assets/port-sunset/1.1.0/cape-tower-opening-bc9d3dfe57eca32a.jpg",
+      "name": "岬角塔 · 开棺之夜",
+      "collection": "port-sunset",
+      "version": "1.1.0",
+      "hash": "bc9d3dfe57eca32a0da15c3d8d0ebc058aeecafc62f291070a1fb711f432d5b2",
+      "bytes": 292386,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "tags": [
+        "开场背景",
+        "岬角塔",
+        "日落港"
+      ],
+      "note": "Port Sunset 来宾登记页的泳池夜景。",
+      "archived": false,
+      "addedAt": "2026-12-08T07:28:07.857Z"
     }
   ]
 }
