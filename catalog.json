@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 140,
+  "revision": 141,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1912,6 +1912,24 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-12-12T01:31:01.992Z"
+    },
+    {
+      "id": "32f0efb0352feb35a9dfa83f5f13ed9cb1666387433b592042159db926280974",
+      "path": "assets/alibi/1.2.1/alibi-0f76040f3d36aa0c.webp",
+      "name": "alibi.webp",
+      "collection": "alibi",
+      "version": "1.2.1",
+      "hash": "0f76040f3d36aa0c25a5d06f16bf9e38946c4fbf4db86c7e245beffcb1f335c2",
+      "bytes": 522152,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-12T02:03:56.236Z"
     }
   ]
 }
