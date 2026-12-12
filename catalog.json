@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 141,
+  "revision": 153,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -1930,6 +1930,135 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-12-12T02:03:56.236Z"
+    },
+    {
+      "id": "192e8d564b0137732e75e536e58ed45dd756978316dd4a045ee3eb38193ed91e",
+      "path": "assets/orpheon/2.0.0/mirror-lake-80b859915af02ccd.webp",
+      "name": "镜湖与星轨",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "80b859915af02ccd38b1b2f105d11cb62a35249a1ff60028e9d5a392a253b67f",
+      "bytes": 99504,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1710,
+      "height": 658,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "浮城",
+        "风景"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.532Z"
+    },
+    {
+      "id": "4269538fd84176e62913b546d957def7ca2651943ab2745b2a72359c8cddc58b",
+      "path": "assets/orpheon/2.0.0/courier-b62619e67e788797.webp",
+      "name": "驿路信使",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "b62619e67e788797ea3cbdfe5f2ddd2e61a52b88c6843e40e51ae729673dda16",
+      "bytes": 82262,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 570,
+      "height": 712,
+      "animated": false,
+      "tags": [
+        "旅人",
+        "肖像"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.547Z"
+    },
+    {
+      "id": "8ee6a13234033bf6e2e208f85a6e00acb7873d25de71c9cd6da1971001b67cf4",
+      "path": "assets/orpheon/2.0.0/continent-d8f20ffdf7d1038f.webp",
+      "name": "奥尔菲翁全图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "d8f20ffdf7d1038f6545f8c39163e394325dc035498b8f76c57084f720c260ca",
+      "bytes": 323582,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1440,
+      "height": 960,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.562Z"
+    },
+    {
+      "id": "e81b5c75c3225db6984a853890b7293731771c9b979fccff5ec7c3db7c5041cd",
+      "path": "assets/orpheon/2.0.0/compass-f49b70476e3b774d.webp",
+      "name": "协会星盘",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "f49b70476e3b774d119720e2efe4ba14481677b1036bdd85ae9a60b28f04e292",
+      "bytes": 55974,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 360,
+      "height": 360,
+      "animated": false,
+      "tags": [
+        "罗盘",
+        "金工",
+        "透明"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.578Z"
+    },
+    {
+      "id": "5211e17ab704c7ac421a35edbe20bc240288c04f70efe4e02b4b42d298fa1795",
+      "path": "assets/orpheon/2.0.0/garnet-44d7d8a4ca6675b9.webp",
+      "name": "绛星翼扣",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "44d7d8a4ca6675b9f4ea9969a4bb246028efb76a0bef96413ce626ec81e48918",
+      "bytes": 40838,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 820,
+      "height": 273,
+      "animated": false,
+      "tags": [
+        "金工",
+        "装饰",
+        "透明"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.595Z"
+    },
+    {
+      "id": "421b80e94f7a00b859aaaf93154ef59f527555c74562432b3f5d8f52a7a0d7ff",
+      "path": "assets/orpheon/2.0.0/calfskin-7486b36bdfd5bbf6.webp",
+      "name": "靛蓝压纹书皮",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "7486b36bdfd5bbf65105dd44e47b6a3d75b03593522406cd583239157c7c7ba6",
+      "bytes": 40034,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 532,
+      "height": 532,
+      "animated": false,
+      "tags": [
+        "皮革",
+        "纹理"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-12T14:47:12.608Z"
     }
   ]
 }
