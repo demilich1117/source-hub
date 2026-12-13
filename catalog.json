@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 153,
+  "revision": 155,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2059,6 +2059,27 @@
       "note": "奥尔菲翁 2.0.0 旅行手册配图，使用 ImageGen 绘制。",
       "archived": false,
       "addedAt": "2026-12-12T14:47:12.608Z"
+    },
+    {
+      "id": "5efaf287c615c045cc4121ef60f9ba63425026696b5311a78f4df0a6be5db61e",
+      "path": "assets/orpheon/2.0.0/rift-a8056a963a830373.webp",
+      "name": "裂隙深处",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "a8056a963a830373eed1026e8f461d458fe602e877447ed9c4442df30f06ac4d",
+      "bytes": 132246,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1774,
+      "height": 887,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地下城"
+      ],
+      "note": "奥尔菲翁 2.0.0 裂隙探索地图配图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:17:49.120Z"
     }
   ]
 }
