@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 155,
+  "revision": 171,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2080,6 +2080,174 @@
       "note": "奥尔菲翁 2.0.0 裂隙探索地图配图，使用 ImageGen 绘制。",
       "archived": false,
       "addedAt": "2026-12-13T02:17:49.120Z"
+    },
+    {
+      "id": "4856d4e3da2238c247c08bc67ab161df430f09f213232ca6cd500ddd24dc30d7",
+      "path": "assets/orpheon/2.0.0/lunaris-5bd146994f201f17.webp",
+      "name": "圣鲁纳利斯 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "5bd146994f201f176145437473fdc70d94533327aa299fe6947da8a1bf8120a7",
+      "bytes": 506928,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.134Z"
+    },
+    {
+      "id": "f53b4c13267436de67b85e701f13d660472411053ba0c9bd76ac92775f5b9317",
+      "path": "assets/orpheon/2.0.0/rift-town-e785462d1d627e1d.webp",
+      "name": "裂隙镇 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "e785462d1d627e1dea0818cf38a8a15c10ba3be13afde72892804691ad66a236",
+      "bytes": 528072,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.142Z"
+    },
+    {
+      "id": "cc22b2a0708f6ec1c71a68d955254e66b6b9cb52bccdb1ec9a29ab0000eb35a2",
+      "path": "assets/orpheon/2.0.0/porto-950d78e8480bcadb.webp",
+      "name": "波尔托 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "950d78e8480bcadb2f74041e6959e4e041a05ecfeca8d0cbb99212fbd467e84d",
+      "bytes": 463538,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.148Z"
+    },
+    {
+      "id": "6914af4ec3efed5c107d7a58a1ab0b5b1a8aaa7d7555c331cff07645a348b125",
+      "path": "assets/orpheon/2.0.0/tidara-c0b7142a2a001d03.webp",
+      "name": "蒂达拉 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "c0b7142a2a001d03eb6975e7d53d7a3711c609aa1181caa2b88cfa5a958ed451",
+      "bytes": 324090,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.154Z"
+    },
+    {
+      "id": "dfc3797cfbc26109e15ed3307434158dfd112b1c87f1bf6fd08475dd5c423829",
+      "path": "assets/orpheon/2.0.0/honey-hollow-65bf9fcfeebe9c71.webp",
+      "name": "蜜糖丘陵 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "65bf9fcfeebe9c7127acdd552a03b2914080ae4d47f1e60deca0fae16b727199",
+      "bytes": 494672,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.160Z"
+    },
+    {
+      "id": "2f0caf6e5e1bfd7129c75f72f315c51a09409f59a252d23a407780402435d9ea",
+      "path": "assets/orpheon/2.0.0/star-orbit-9decdc14bd5161c2.webp",
+      "name": "星轨 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "9decdc14bd5161c2087e536e436730ad82212f331d1f3cd88788c4306e448f54",
+      "bytes": 284468,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.166Z"
+    },
+    {
+      "id": "4cddf39d2b945a9ada35eadd6b51efeba17a9f68c300a5c36d1ceb256d3adf33",
+      "path": "assets/orpheon/2.0.0/verdanthea-214ac5db08f27c60.webp",
+      "name": "维尔丹瑟 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "214ac5db08f27c600bd6d0301798c3684b384a1a1ad771aff40dd221b8cf0a82",
+      "bytes": 527790,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.172Z"
+    },
+    {
+      "id": "29292e2f71f2acc9e6583560a073a4c7fef0060f27eee33e40231787ae89b69d",
+      "path": "assets/orpheon/2.0.0/dragons-slumber-e9c7498225c371c2.webp",
+      "name": "龙眠之地 · 区域图",
+      "collection": "orpheon",
+      "version": "2.0.0",
+      "hash": "e9c7498225c371c2de03d8f8f45add8a944339229f8b36599fb4e6829500d6c6",
+      "bytes": 518382,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [
+        "西幻",
+        "地图"
+      ],
+      "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-13T02:47:09.178Z"
     }
   ]
 }
