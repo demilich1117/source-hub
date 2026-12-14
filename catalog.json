@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 171,
+  "revision": 185,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2248,6 +2248,160 @@
       "note": "奥尔菲翁 2.0.0 旅行手册区域图，由 Gemini 提供提示词，ImageGen 绘制。",
       "archived": false,
       "addedAt": "2026-12-13T02:47:09.178Z"
+    },
+    {
+      "id": "8e364544436e17ab033a265d049cea780006ce1f9edcc4536465eef26a6f2514",
+      "path": "assets/spring-cat/1.1.0/cover-ab8a6e67fab84959.png",
+      "name": "春猫儿 · 卷首 · 一只猫儿，半卷春情",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "ab8a6e67fab84959986ae6fb38540ee506415b23381a30fc5208e54e46a53b3c",
+      "bytes": 2370104,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1536,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "卷首"
+      ],
+      "note": "《春猫儿》原卷首插画，原图迁移。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:03.185Z"
+    },
+    {
+      "id": "29515a5d99dbd397dd9493dcadd15dafcec3f9085e4601fa0ba021baf91fe886",
+      "path": "assets/spring-cat/1.1.0/dayou-a851ae6ba0005b3e.webp",
+      "name": "春猫儿 · 大宥五域",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "a851ae6ba0005b3eb041e1a4fd13de5925dcd423fa62e796461556ac6efc7310",
+      "bytes": 837070,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:04.146Z"
+    },
+    {
+      "id": "b1ae711a83b93d67c48a016504b513cfcaca300949964a7f27a7e743c314ec6b",
+      "path": "assets/spring-cat/1.1.0/steppe-68d6d9f20cbff13e.webp",
+      "name": "春猫儿 · 塞外 · 金帐驼铃",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "68d6d9f20cbff13eb050fb8c3641457d97965810de342d624ef7cc8fc9dc4185",
+      "bytes": 798890,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:05.093Z"
+    },
+    {
+      "id": "d39a64660896c7cb5e4edfa994809f91920f6f42a64a33a5a6f887a44969928a",
+      "path": "assets/spring-cat/1.1.0/capital-5ce043d10f36fecb.webp",
+      "name": "春猫儿 · 京畿 · 宫墙春深",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "5ce043d10f36fecb1c5875257d0b7ae97ff82a3043435952e8cabdc8c4d8e6c9",
+      "bytes": 849846,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:06.054Z"
+    },
+    {
+      "id": "46bcf5f0461902ff2dce8681d601f819fce3b7ee696e71eabff4c75359856864",
+      "path": "assets/spring-cat/1.1.0/crossroads-a8ec29c2f9de21d8.webp",
+      "name": "春猫儿 · 中原 · 汴水舟楫",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "a8ec29c2f9de21d84c99e3b5c4e78787ff13158bcdf3749b61c8f8b006624ef2",
+      "bytes": 898342,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:07.004Z"
+    },
+    {
+      "id": "7281ac6d34a335fac78b09e9d90639f98af57f3c34a592e5a5b1f7e96c01e5e7",
+      "path": "assets/spring-cat/1.1.0/jiangnan-fad9a1390f404321.webp",
+      "name": "春猫儿 · 江南 · 一篙烟水",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "fad9a1390f4043213a1290a073c688fab966328be24ca1655971bd79684d8b09",
+      "bytes": 827320,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:07.882Z"
+    },
+    {
+      "id": "ffc29ce134d513508416b8fd8e5da641a2fafc41352d4cd3da76498b8e327c38",
+      "path": "assets/spring-cat/1.1.0/bashu-ca173b7163599472.webp",
+      "name": "春猫儿 · 巴蜀 · 青山问道",
+      "collection": "spring-cat",
+      "version": "1.1.0",
+      "hash": "ca173b7163599472c07e3a8733eeaf5234c22c06c2f7e7ffb7668752976659a7",
+      "bytes": 825274,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠舆图"
+      ],
+      "note": "《春猫儿·大宥风流录》绘本舆图。",
+      "archived": false,
+      "addedAt": "2026-12-14T06:41:08.785Z"
     }
   ]
 }
