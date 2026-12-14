@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 185,
+  "revision": 187,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2402,6 +2402,28 @@
       "note": "《春猫儿·大宥风流录》绘本舆图。",
       "archived": false,
       "addedAt": "2026-12-14T06:41:08.785Z"
+    },
+    {
+      "id": "acfb6d475365e1c1b33021e095525a1ad494001e55edf200880f448d3f0e9abc",
+      "path": "assets/spring-cat/1.2.0/window-cat-a66cea2422dee54d.webp",
+      "name": "春猫儿 · 午后占窗",
+      "collection": "spring-cat",
+      "version": "1.2.0",
+      "hash": "a66cea2422dee54d726f666e28f1fdbe2faf20752956c461c743ebcb3a120f65",
+      "bytes": 371838,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 2172,
+      "height": 724,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "武侠绘本"
+      ],
+      "note": "《春猫儿·大宥风流录》状态栏题图。",
+      "archived": false,
+      "addedAt": "2026-12-14T07:04:48.419Z"
     }
   ]
 }
