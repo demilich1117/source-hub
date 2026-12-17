@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 187,
+  "revision": 199,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2424,6 +2424,138 @@
       "note": "《春猫儿·大宥风流录》状态栏题图。",
       "archived": false,
       "addedAt": "2026-12-14T07:04:48.419Z"
+    },
+    {
+      "id": "61ff45b47d042b2cfabc06ed2d6bc216f3e89727e266edf7207987e39a18cf6f",
+      "path": "assets/dean-marlow/4.3.0/dean-3271cf14fe6e0d99.webp",
+      "name": "一路向南 · 迪恩与海星影院",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "3271cf14fe6e0d99e0a9533588ce5ec5c32977e3457370060266d4c9a40f2c75",
+      "bytes": 406070,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1858,
+      "height": 846,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.080Z"
+    },
+    {
+      "id": "6d8f10a7e023950a00123d5754678342d1280a28ddcd5c16b0a89ee45cb2869d",
+      "path": "assets/dean-marlow/4.3.0/episodes-8c23e47cbe0fdbbe.webp",
+      "name": "一路向南 · 四幕开场",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "8c23e47cbe0fdbbe33dd0d389bdeb168daf7fd514ad2589c91bf72cda0b83013",
+      "bytes": 450616,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1400,
+      "height": 788,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.096Z"
+    },
+    {
+      "id": "443fbfcc3ef9975c5ca5d33c77d263b7b5015d339561a6c482e3a0dadd81bdea",
+      "path": "assets/dean-marlow/4.3.0/previously-daa722e0d75ae345.webp",
+      "name": "一路向南 · 相识三幕",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "daa722e0d75ae34590baa178167e4dc3478a9ee96c38f4055c07ba623187ad07",
+      "bytes": 491330,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.112Z"
+    },
+    {
+      "id": "2825aae9617a6b521d372a28386e87ff34954e1309e49d68b58e9026e4c046e2",
+      "path": "assets/dean-marlow/4.3.0/sunset-58cdef7c5445df52.webp",
+      "name": "一路向南 · 鲻鱼港日落",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "58cdef7c5445df5265635717158898bd28f9f6d7e2be0df89c83bb369fd2763a",
+      "bytes": 278334,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 840,
+      "height": 1493,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.128Z"
+    },
+    {
+      "id": "349037a212f3630a4f05bb014eaf26f3ac573a8b59530042a434e5abcf872568",
+      "path": "assets/dean-marlow/4.3.0/neon-fa523551ddba9b68.webp",
+      "name": "一路向南 · 圣柯拉夜色",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "fa523551ddba9b6830135080c0ccb7a649ba68743f0c30fca99011a4f5216d35",
+      "bytes": 247866,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 840,
+      "height": 1493,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.142Z"
+    },
+    {
+      "id": "5c0f1505cd4318f7c2585c77db78ef1bb3649b381ad684872c7f272f8c36a7c3",
+      "path": "assets/dean-marlow/4.3.0/pelican-6b5c5a1571bbcf79.webp",
+      "name": "一路向南 · 偷虾的鹈鹕",
+      "collection": "dean-marlow",
+      "version": "4.3.0",
+      "hash": "6b5c5a1571bbcf79477797da23055c86cdedc41b5d34c722fd62ce4c47caa2d5",
+      "bytes": 236138,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 900,
+      "height": 675,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "佛州"
+      ],
+      "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:26:38.154Z"
     }
   ]
 }
