@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 199,
+  "revision": 203,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2556,6 +2556,50 @@
       "note": "迪恩·马洛 4.3 插画，使用 ImageGen 制作。",
       "archived": false,
       "addedAt": "2026-12-17T00:26:38.154Z"
+    },
+    {
+      "id": "580644468d7f617e0b3df1fcfa6f01b7b17d52766624aa768802fc6c4b137658",
+      "path": "assets/dean-marlow/4.3.1/dusk-truck-4ae06b8f2b3ac826.webp",
+      "name": "一路向南 · 暮色皮卡",
+      "collection": "dean-marlow",
+      "version": "4.3.1",
+      "hash": "4ae06b8f2b3ac826232d7a55ea6a0f7df0224ea18764d07d418e5c1dd8384cc5",
+      "bytes": 102348,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 930,
+      "height": 1652,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "手机壁纸"
+      ],
+      "note": "迪恩·马洛 4.3.1 手机低饱和壁纸，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:39:31.458Z"
+    },
+    {
+      "id": "97196bb79cc429bfce9fa897a5f0e0392a163ee70c43ab6798bd49d81e40a29c",
+      "path": "assets/dean-marlow/4.3.1/moonlit-bay-5dbef830cb9198aa.webp",
+      "name": "一路向南 · 月下泊船",
+      "collection": "dean-marlow",
+      "version": "4.3.1",
+      "hash": "5dbef830cb9198aa627e394ad769dcb95fee0eae63916e960e0a6ae419f2f492",
+      "bytes": 38264,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 930,
+      "height": 1652,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "美式漫画",
+        "手机壁纸"
+      ],
+      "note": "迪恩·马洛 4.3.1 手机低饱和壁纸，使用 ImageGen 制作。",
+      "archived": false,
+      "addedAt": "2026-12-17T00:39:31.474Z"
     }
   ]
 }
