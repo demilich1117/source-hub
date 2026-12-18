@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 217,
+  "revision": 225,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2754,6 +2754,94 @@
       "note": "《一路向南》4.3.2 · 手机头像，使用 ImageGen 绘制。",
       "archived": false,
       "addedAt": "2026-12-18T02:49:46.199Z"
+    },
+    {
+      "id": "3c5a8e458897e753231a818d093d824fa78799258a0cfcb4ee3398b4d32d6005",
+      "path": "assets/spring-cat/1.2.0/01-trace-a1d20cc339b0fb38.png",
+      "name": "春猫儿 · 猫踪 · 1.2.0 预览",
+      "collection": "spring-cat",
+      "version": "1.2.0",
+      "hash": "a1d20cc339b0fb38152e160ebcea987cbc439cda4c259916109164404b82dc85",
+      "bytes": 1565718,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1410,
+      "height": 1022,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "界面预览"
+      ],
+      "note": "《春猫儿·大宥风流录》猫踪界面，使用示例数据。",
+      "archived": false,
+      "addedAt": "2026-12-18T09:23:31.642Z"
+    },
+    {
+      "id": "a213a683408458e20c2a73501e9f2b135849b4d9100b1683aea82a1f49979921",
+      "path": "assets/spring-cat/1.2.0/02-ledger-d6664662a2e6622e.png",
+      "name": "春猫儿 · 春账 · 1.2.0 预览",
+      "collection": "spring-cat",
+      "version": "1.2.0",
+      "hash": "d6664662a2e6622e5b786275b4e4945630bce2dbfffd8366c972e109650aefc8",
+      "bytes": 1559125,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1410,
+      "height": 1314,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "界面预览"
+      ],
+      "note": "《春猫儿·大宥风流录》春账界面，使用示例数据。",
+      "archived": false,
+      "addedAt": "2026-12-18T09:23:32.478Z"
+    },
+    {
+      "id": "c1a45877803de45b983690fdc16e6853d3f522eb681da5fa242f3e8ed712821f",
+      "path": "assets/spring-cat/1.2.0/03-jiangnan-641f6a77d783a142.png",
+      "name": "春猫儿 · 江南舆图 · 1.2.0 预览",
+      "collection": "spring-cat",
+      "version": "1.2.0",
+      "hash": "641f6a77d783a142ea8612db2cbb8197481362eb824257911de610f083f6215c",
+      "bytes": 3264249,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1410,
+      "height": 1545,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "界面预览"
+      ],
+      "note": "《春猫儿·大宥风流录》江南舆图界面，使用示例数据。",
+      "archived": false,
+      "addedAt": "2026-12-18T09:23:33.286Z"
+    },
+    {
+      "id": "7693ef51cc0ecfd46af6d8ebef69123d16b889dcc3e864acfb56884679ad1c95",
+      "path": "assets/spring-cat/1.2.0/04-rumor-628a43c8897322e5.png",
+      "name": "春猫儿 · 风闻 · 1.2.0 预览",
+      "collection": "spring-cat",
+      "version": "1.2.0",
+      "hash": "628a43c8897322e5719fb628310987b98bdc0b4e8bd3d0d4f1cabb723a45bdaa",
+      "bytes": 1541587,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 1410,
+      "height": 1179,
+      "animated": false,
+      "tags": [
+        "春猫儿",
+        "大宥风流录",
+        "界面预览"
+      ],
+      "note": "《春猫儿·大宥风流录》风闻界面，使用示例数据。",
+      "archived": false,
+      "addedAt": "2026-12-18T09:23:34.327Z"
     }
   ]
 }
