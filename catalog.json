@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 203,
+  "revision": 217,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2600,6 +2600,160 @@
       "note": "迪恩·马洛 4.3.1 手机低饱和壁纸，使用 ImageGen 制作。",
       "archived": false,
       "addedAt": "2026-12-17T00:39:31.474Z"
+    },
+    {
+      "id": "0585b402dc24297a8fd60855ee88632b15e207703a99b4d0e414692f5b19c4c0",
+      "path": "assets/dean-marlow/4.3.2/dean-dbf2f729b2a092f6.webp",
+      "name": "一路向南 · 修船厂的迪恩",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "dbf2f729b2a092f6f09424f0b309d1b3859dd34acb32bca0ce5f95a83df1253d",
+      "bytes": 357730,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1860,
+      "height": 846,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "开场头图"
+      ],
+      "note": "《一路向南》4.3.2 · 开场头图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:07.374Z"
+    },
+    {
+      "id": "a693cc3cbb7f894d081248fcadfd1c974dbc2ee20211dade6baddd5d56bd0d5c",
+      "path": "assets/dean-marlow/4.3.2/casting-2a1b22577e0a4207.webp",
+      "name": "一路向南 · 海星与跨海桥",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "2a1b22577e0a4207c92b810a985f3dacd1c2027f6dd767ed85cf18f67241d9c3",
+      "bytes": 301140,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 2172,
+      "height": 724,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "建角头图"
+      ],
+      "note": "《一路向南》4.3.2 · 建角头图，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:08.276Z"
+    },
+    {
+      "id": "ed5b04aa80d9470e15435af41b4b91e3dd025e34c559a2a7a75cd0af727513e1",
+      "path": "assets/dean-marlow/4.3.2/episodes-6b73f1e49d9cb85d.webp",
+      "name": "一路向南 · 六月十二日的四幕",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "6b73f1e49d9cb85d9d3b203e916261e8e81ff070f10cb1b4c1e7689501a56229",
+      "bytes": 420564,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "开场选择"
+      ],
+      "note": "《一路向南》4.3.2 · 开场选择，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:09.148Z"
+    },
+    {
+      "id": "7cc50b995b273285c239b19541a86a1fe6036dc70e653bbd04697566f9607e91",
+      "path": "assets/dean-marlow/4.3.2/previously-e55d172c186697ac.webp",
+      "name": "一路向南 · 黄铜打火机",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "e55d172c186697ac60f1db28d304f5e53c79b99e97de95a9f4987b7c1d430dc4",
+      "bytes": 404322,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1254,
+      "height": 1254,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "前情提要"
+      ],
+      "note": "《一路向南》4.3.2 · 前情提要，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:10.007Z"
+    },
+    {
+      "id": "972085a6bd659c8b6f0f3e40abdf146ae3cb325fc4d6f54303648f9e568847c1",
+      "path": "assets/dean-marlow/4.3.2/dusk-truck-45a71d5a724cd2c4.webp",
+      "name": "一路向南 · 鲻鱼港的暮色皮卡",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "45a71d5a724cd2c4102785a04605c42ba273ae661840dc7b961959add923de22",
+      "bytes": 174538,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 941,
+      "height": 1672,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "手机壁纸"
+      ],
+      "note": "《一路向南》4.3.2 · 手机壁纸，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:10.801Z"
+    },
+    {
+      "id": "75773fc45c189788a9333a9f217c1a19d0b7ec7581732ee66a46ef0b1b093a0e",
+      "path": "assets/dean-marlow/4.3.2/moonlit-bay-e42178454ab25acc.webp",
+      "name": "一路向南 · 圣柯拉月下泊船",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "e42178454ab25acca8c18d00eb483271759af1eba27266c0fcb1bc1dcca418dd",
+      "bytes": 164142,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 941,
+      "height": 1672,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "手机壁纸"
+      ],
+      "note": "《一路向南》4.3.2 · 手机壁纸，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:47:11.662Z"
+    },
+    {
+      "id": "48884e1ec18d65a002b18ebe11a62d2c530e4ded5a9224ccec1e350c80a8bf1c",
+      "path": "assets/dean-marlow/4.3.2/avatar-345ca4bba4176233.webp",
+      "name": "一路向南 · 迪恩的捏脸头像",
+      "collection": "dean-marlow",
+      "version": "4.3.2",
+      "hash": "345ca4bba4176233097ff771a5db5842f434521b7da70f557f97d2f6f49a9054",
+      "bytes": 19088,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 384,
+      "height": 384,
+      "animated": false,
+      "tags": [
+        "迪恩·马洛",
+        "佛州海岸",
+        "手机头像"
+      ],
+      "note": "《一路向南》4.3.2 · 手机头像，使用 ImageGen 绘制。",
+      "archived": false,
+      "addedAt": "2026-12-18T02:49:46.199Z"
     }
   ]
 }
