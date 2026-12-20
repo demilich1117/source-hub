@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 227,
+  "revision": 229,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2863,6 +2863,42 @@
       "note": "圣朱尔斯，下午四点四十分。",
       "archived": false,
       "addedAt": "2026-12-20T03:35:15.477Z"
+    },
+    {
+      "id": "5a9df9382f449c31ed2963fe0ed3aa97dc77d6ef5e9d333861d7379bb511a8b1",
+      "path": "assets/pontblanc/1.0.0/chroniques-2373b5cface34caf.webp",
+      "name": "chroniques.webp",
+      "collection": "pontblanc",
+      "version": "1.0.0",
+      "hash": "2373b5cface34caf52290933d24ccb10182b5b7e2801a51f9e9ba44fe7b38ee8",
+      "bytes": 499122,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-20T09:15:56.084Z"
+    },
+    {
+      "id": "2fe4d2a640e36dbeabf51bc9998ee34e05438b567218f61307eac02d791ecab2",
+      "path": "assets/pontblanc/1.0.0/marginalia-68810f3c5068b874.webp",
+      "name": "marginalia.webp",
+      "collection": "pontblanc",
+      "version": "1.0.0",
+      "hash": "68810f3c5068b8742b01965e83297e0dcc3a0daa1680b43d3e1b56e1e03a0581",
+      "bytes": 851558,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1536,
+      "height": 1024,
+      "animated": false,
+      "tags": [],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-20T09:15:57.210Z"
     }
   ]
 }
