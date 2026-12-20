@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 225,
+  "revision": 227,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2842,6 +2842,27 @@
       "note": "《春猫儿·大宥风流录》风闻界面，使用示例数据。",
       "archived": false,
       "addedAt": "2026-12-18T09:23:34.327Z"
+    },
+    {
+      "id": "94adddf00198230f4a4e40f38d2d72d11afc4f168e2a23889e6fbe6e94d4e193",
+      "path": "assets/good-on-mondays/1.0.0/cover-385242e104109153.jpg",
+      "name": "周一再当好人 · 雷吉",
+      "collection": "good-on-mondays",
+      "version": "1.0.0",
+      "hash": "385242e104109153e541813fc433ccd61fa43b5c4100fa3334a93d211bba51a2",
+      "bytes": 407904,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "tags": [
+        "水彩",
+        "头图"
+      ],
+      "note": "圣朱尔斯，下午四点四十分。",
+      "archived": false,
+      "addedAt": "2026-12-20T03:35:15.477Z"
     }
   ]
 }
