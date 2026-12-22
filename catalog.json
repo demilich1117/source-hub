@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 229,
+  "revision": 247,
   "assets": [
     {
       "id": "41fbfcf8b117781b779e457d87d1abf17a72c78ec4b14c7b6a78deb8dcdd433b",
@@ -2899,6 +2899,204 @@
       "note": "",
       "archived": false,
       "addedAt": "2026-12-20T09:15:57.210Z"
+    },
+    {
+      "id": "8f1df017128c75a5fd14bbaa211cf5dc3be9ff4e2baa21e584cd7748fe2b0f38",
+      "path": "assets/palace-of-pleasure/1.1/night-window-d27a766e8ba65b45.webp",
+      "name": "欢愉之宫 · 夜窗",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "d27a766e8ba65b4525c8d7a802c794fad87ca2c8b203137517a5f604f9d95809",
+      "bytes": 604622,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1024,
+      "height": 1536,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "创建角色",
+        "彩窗"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.625Z"
+    },
+    {
+      "id": "814c63a7bb07e6bad6fbc9db276f434de6a44de4f9ce6e4046b7880bee1c4414",
+      "path": "assets/palace-of-pleasure/1.1/moonlit-window-f3e73f85d997a13d.webp",
+      "name": "欢愉之宫 · 月下横窗",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "f3e73f85d997a13d77e193779f7dd6a5780f504a626e8149e1c1e40dc5337b27",
+      "bytes": 464700,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 2021,
+      "height": 778,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "创建角色",
+        "彩窗"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.647Z"
+    },
+    {
+      "id": "4778ebad65f0a7b670cbc32b6fcbdbe07cce4bd439e777619ae1a7d43eea1157",
+      "path": "assets/palace-of-pleasure/1.1/palace-2b0cd694dcc38301.webp",
+      "name": "欢愉之宫 · 宫殿",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "2b0cd694dcc38301f9ec11687a590a3dd174b006a6ce822075a33ffa24f037f1",
+      "bytes": 346388,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 1474,
+      "height": 1067,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "状态栏",
+        "彩窗"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.667Z"
+    },
+    {
+      "id": "348cf3f97cb259c351ddcdef15a75f1a0025ccca829db0e545869c3c96f1ad3c",
+      "path": "assets/palace-of-pleasure/1.1/portrait-window-d940f833bee10c8d.webp",
+      "name": "欢愉之宫 · 竖窗",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "d940f833bee10c8d79c81467e1eb80680792e62ba339827ac019c2bda78a674e",
+      "bytes": 259444,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 941,
+      "height": 1672,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "状态栏",
+        "彩窗"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.690Z"
+    },
+    {
+      "id": "0b36ff899da1ad39f9d377b43fc8b17a02441f02c3908de423c6c1c3fc992d59",
+      "path": "assets/palace-of-pleasure/1.1/gate-225102705a74cca6.webp",
+      "name": "欢愉之宫 · 门扉",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "225102705a74cca6326922554ecc5dae4caabfc42d3c17110dc623ff480e71d4",
+      "bytes": 136478,
+      "ext": "webp",
+      "mime": "image/webp",
+      "width": 2172,
+      "height": 724,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "状态栏",
+        "彩窗"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.710Z"
+    },
+    {
+      "id": "a0832c29cc1e0e4d6f8f022fe6276b8e613f62d034546366629d6bbd26b732dc",
+      "path": "assets/palace-of-pleasure/1.1/invitation-flourish-10d5762bd70e075f.png",
+      "name": "欢愉之宫 · 名帖花饰",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "10d5762bd70e075f17da0b1c26f1239ef79f60510dcaed0cdf23563692729262",
+      "bytes": 5913,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 400,
+      "height": 56,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "创建角色",
+        "装饰"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.730Z"
+    },
+    {
+      "id": "b5356aaaf111dbf9d623718a7275f5217533b570a3a390651c2a31908092768e",
+      "path": "assets/palace-of-pleasure/1.1/invitation-button-4ab585ad343cf276.png",
+      "name": "欢愉之宫 · 入宫按钮",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "4ab585ad343cf2767d35e64464c8535d11185f230ebcfbc5681eb2a31b070cdb",
+      "bytes": 64995,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 928,
+      "height": 208,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "创建角色",
+        "装饰"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.744Z"
+    },
+    {
+      "id": "16edc1a3eb4b8eb7e552f8fe3bd0387dfb46f3875cebfc340ff5ed5ff3f4bd5c",
+      "path": "assets/palace-of-pleasure/1.1/palace-flourish-f618ed3470c23e3a.png",
+      "name": "欢愉之宫 · 宫室花饰",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "f618ed3470c23e3ab121dce7616a95e94d199d89db4b7b35b6804c1ac7d5ffbf",
+      "bytes": 5913,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 256,
+      "height": 72,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "状态栏",
+        "装饰"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.759Z"
+    },
+    {
+      "id": "bd6912775782bde93d0e3ae5bc170953381f660275afb3b7a2369e09a0bf784d",
+      "path": "assets/palace-of-pleasure/1.1/palace-button-d2b4eec291afba0d.png",
+      "name": "欢愉之宫 · 宫室按钮",
+      "collection": "palace-of-pleasure",
+      "version": "1.1",
+      "hash": "d2b4eec291afba0d12c30a918348f05722349e0875c6389057071dfba0b47caf",
+      "bytes": 16756,
+      "ext": "png",
+      "mime": "image/png",
+      "width": 472,
+      "height": 152,
+      "animated": false,
+      "tags": [
+        "欢愉之宫",
+        "状态栏",
+        "装饰"
+      ],
+      "note": "",
+      "archived": false,
+      "addedAt": "2026-12-22T08:19:39.774Z"
     }
   ]
 }
